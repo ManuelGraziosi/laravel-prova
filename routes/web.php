@@ -11,3 +11,13 @@ Route::get('/', function () {
         'data' => $data
     ]);
 });
+
+Route::get('/about-us', function () {
+    return view('about-us
+    ');
+})->name('about-us');
+
+Route::get('/list', function () {
+    return view('list
+    ');
+})->name('list');

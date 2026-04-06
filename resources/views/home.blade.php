@@ -9,6 +9,12 @@
 </head>
 
 <body>
+    <header>
+        <ul>
+            <li><a href="{{ route('list') }}">List</a></li>
+            <li><a href="{{ route('about-us') }}">About Us</a></li>
+        </ul>
+    </header>
     <div class="container">
         <h1>Welcome Laravel</h1>
         <div>
